@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Sedir Ads</string>
+    <string name="app_start_url">https://sedirads.com/</string>
+    <string name="download_description">Downloading file…</string>
+    <string name="download_started">Download started</string>
+    <string name="connection_error">Unable to load the page.</string>
+    <string name="no_app_found">No app found to open this link.</string>
+    <string name="no_file_picker">No file picker available on this device.</string>
+    <string name="notification_denied_message">Notifications were not allowed.</string>
+</resources>
